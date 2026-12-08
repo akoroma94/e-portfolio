@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akmed Koroma</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="index.js"></script>
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "7fv-YwHc73G-3X5p0",
+      });
+   })();
+</script>
+</head>
+<body>
+  <section id="landing-page" onmousemove="moveBackground(event)">
+    <nav>
+      <figure>
+        <img id="personal-logo" src="./assets/Ak Header Logo.png" alt="">
+      </figure>
+      <ul class="nav__link--list">
+        <li class="nav__link" onclick="toggleModal()">
+          <a href="#" class="
+          nav__link--anchor
+          link__hover-effect
+          link__hover-effect--black
+          ">About</a>
+        </li>
+        <li class="nav__link">
+          <a href="#projects" class="
+          nav__link--anchor
+          link__hover-effect
+          link__hover-effect--black
+          ">Projects</a>
+        </li>
+        <li class="nav__link" onclick="toggleModal()">
+          <a href="#" class="
+          nav__link--anchor
+          link__hover-effect
+          link__hover-effect--black
+          ">Contact</a>
+        </li>
+        <li class="nav__link click" onclick="toggleContrast()">
+          <a href="#" class="
+          nav__link--anchor
+          link__hover-effect
+          link__hover-effect--black
+          "><i class="fas fa-adjust"></i></a>
+        </li>
+      </ul>
+    </nav>
+    <header class="header">
+      <div class="header__content">
+        <h1 class="title">Hey</h1> 
+        <h1 class="title orange">I'm Akmed Koroma</h1> 
+        <p class="header__para">
+         I'm a <b class="orange">Frontend Software Engineer</b> with a strong passion for building web applications with great user experiences. 
+         <br>
+         Here's a bit more <b class="orange click" onclick="toggleModal()">about me.</b> 
+        </p>
+        <div class="social__list">
+          <a href="https://www.linkedin.com/in/akmed-koroma-803378a1" class="social__link click">
+            <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          <a href="https://github.com/akoroma94" target="_blank" class="social__link click">
+            <i class="fa-brands fa-github"></i>
+            </a>
+          <a href="./assets/Linked In Resume.pdf" target="_blank" class="social__link click">
+            <i class="fa-solid fa-file-pdf"></i>     
+          </a>
+        </div>
+      </div>
+    </header>
+    <a href="#">
+      <button class="mail__btn click" onclick="toggleModal()">
+        <i class="fa-solid fa-envelope"></i>
+      </button>
+    </a>
+      <a href="#projects" class="scroll">
+        <div class="scroll__icon click"></div>
+      </a>
+      <div class="modal">
+        <div class="modal__half modal__about">
+          <h3 class="modal__title modal__title--about">Here's a bit about me.</h3>
+          <h4 class="modal__sub-title modal__sub-title--about"> Akmed Koroma Frontend Software Engineer</h4>
+          <p class="modal__para"> I'm a zealous <b class="orange">frontend software engineer</b> with a strong passion for developing websites with great <b class="orange">user experiences.</b> <br>
+            I currently work on extremely difficult engineering problems and learn from a team consisting of some of the most <b class="orange">talented</b> and <b class="orange">experienced</b> software engineers everyday.
+          </p>
+          <div class="modal__languages">
+            <figure class="modal__language">
+              <img class="modal__language--img" src="./assets/html logo.PNG" alt="HTML">
+            <span class="language__name">HTML</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png" alt="CSS">
+            <span class="language__name">CSS</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png" alt="JavaScript">
+            <span class="language__name">JavaScript</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/typescript-3521774-2945272.png" alt="TypeScript">
+            <span class="language__name">TypeScript</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://mobx.js.org/img/mobx.png" alt="MobX">
+            <span class="language__name">MobX</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/react-3-1175109.png" alt="React">
+            <span class="language__name">React</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/vue-282497.png" alt="Vue">
+            <span class="language__name">Vue</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/nuxt-dot-js-3628959-3030184.png" alt="Nuxt">
+            <span class="language__name">Nuxt</span>
+            </figure>
+          </div>
+        </div>
+        <div class="modal__half modal__contact">
+          <i class="fas fa-times modal__exit click" onclick="toggleModal()"></i>
+          <h3 class="modal__title modal__title--contact">
+            Let's have a chat!
+          </h3>
+          <h3 class="modal__sub-title modal__sub-title--contact">
+            I'm currently open to new opportunities.
+          </h3>
+          <form id="contact__form" onsubmit="contact(event)">
+            <div class="form__item">
+             <label class="form__item--label">Name</label> 
+             <input class="input" name="user_name" type="text" required></input> 
+            </div>
+            <div class="form__item">
+             <label class="form__item--label">Email</label> 
+             <input class="input" name="user_email" type="email" required></input> 
+            </div>
+            <div class="form__item">
+             <label class="form__item--label">Message</label> 
+             <textarea class="input" name="message" type="text" required></textarea> 
+            </div>
+            <button id="contact__submit" class="form__submit"> Send it my way! 
+            </button>
+          </form>
+          <div class="modal__overlay modal__overlay--loading">
+           <i class="fas fa-spinner"></i> 
+          </div>
+          <div class="modal__overlay modal__overlay--success">
+            Thanks for the message! Looking forward to speaking to you soon.
+          </div>
+        </div>
+        <i class="fas fa-times modal__exit click" onclick="toggleModal()"></i>
+      </div>
+      <img src="./assets/semi circle.svg" class="shape shape--0">
+      <img src="./assets/circle.svg" class="shape shape--1">
+      <img src="./assets/squiggly.svg" class="shape shape--2">
+      <img src="./assets/circle.svg" class="shape shape--3">
+      <img src="./assets/triangle.svg" class="shape shape--4">
+      <img src="./assets/circle.svg" class="shape shape--5">
+      <img src="./assets/squiggly.svg" class="shape shape--6">
+      <img src="./assets/circle.svg" class="shape shape--7">
+      <img src="./assets/semi circle.svg" class="shape shape--8">
+  </section>
+  <section id="projects">
+    <div class="container">
+      <div class="row">
+        <h1 class="section__title">
+          Here are some of my <span class="orange">projects</span>
+        </h1>
+        <ul class="project__list">
+          <li class="project">
+            <div class="project__wrapper">
+              <img src="./assets/Project 1 FES Landing page.PNG" class="project__img" alt="">
+              <div class="project__wrapper--bg"></div>
+              <div class="project__description">
+                <h3 class="project__description--title">
+                  FES Landing Page 
+                </h3>
+                <h4 class="project__description--sub-title">
+                  HTML, CSS
+                </h4>
+                <p class="project__description--para">
+                  The Frontend Simplified Mini Project is an educational landing page designed to promote a software engineering and frontend web development learning platform. It features a homepage introducing the platform, an About section providing information about the learning program, a Social section highlighting community engagement, and a Contact section with a form that allows visitors to submit inquiries. The website also includes a navigation menu with links to the main sections, visual elements, branding, and copyright information to create a user-friendly experience. Hosted on GitHub Pages, the project demonstrates fundamental frontend web development concepts, including HTML page structure, CSS styling, webpage layout, navigation, and user interface design. Overall, the website serves as a promotional platform for frontend development education while showcasing the essential skills involved in building and organizing a functional website.
+                </p>
+                <div class="project__description--links">
+                  <a href="#" class="project__description--link">
+                    <i class="fa-brands fa-github"></i>
+                  <a href="https://akoroma94.github.io/mini-project/" class="project__description--link">
+                    <i class="fas fa-link"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="project">
+            <div class="project__wrapper">
+              <img src="./assets/Project 2 e-commerce.PNG" class="project__img" alt="">
+              <div class="project__wrapper--bg"></div>
+              <div class="project__description">
+                <h3 class="project__description--title">
+                  E-Commerce Page 
+                </h3>
+                <h4 class="project__description--sub-title">
+                  HTML, CSS, Javascript
+                </h4>
+                <p class="project__description--para">
+                  The Library website is an e-commerce platform designed to provide users with a convenient and affordable way to browse and purchase books online. Its primary purpose is to make a wide variety of books accessible to readers across different categories, including personal development, business, technology, and self-improvement. The website features a homepage with a welcoming introduction, navigation links for Home, Books, and Contacts, and a Browse Books section that allows visitors to explore available titles. It also includes a Why Choose Library section highlighting benefits such as quick access to purchased books, a collection of over 10,000 books, and affordable pricing. Additionally, the website showcases Featured Books and Latest Books, displaying book covers, titles, and prices to help customers discover and select products. Overall, the Library website provides a simple and user-friendly online shopping experience while demonstrating frontend web development concepts such as HTML structure, CSS styling, product listings, navigation, responsive layouts, and e-commerce user interface design.
+                </p>
+                <div class="project__description--links">
+                  <a href="#" class="project__description--link">
+                    <i class="fa-brands fa-github"></i>
+                  <a href="https://akoroma94.github.io/e-commerce/" class="project__description--link">
+                    <i class="fas fa-link"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="project">
+            <div class="project__wrapper">
+              <img src="./assets/Project 3 Treact.PNG" class="project__img" alt="">
+              <div class="project__wrapper--bg"></div>
+              <div class="project__description">
+                <h3 class="project__description--title">
+                  Treact Page 
+                </h3>
+                <h4 class="project__description--sub-title">
+                  HTML, CSS, Javascript 
+                </h4>
+                <p class="project__description--para">
+                </p>
+                <div class="project__description--links">
+                  <p>
+                  The Treact website is a modern, professional landing page designed to promote and showcase customizable React website templates for individuals, small businesses, and large organizations. Its primary purpose is to provide visitors with easy-to-use, professionally designed website templates that are simple to set up, understand, and customize. The website features a navigation menu with About, Blog, Pricing, Contact Us, Login, and Sign Up sections, as well as a homepage introducing its services and encouraging visitors to get started. It includes a features section highlighting security, 24/7 support, customization, reliability, speed, and ease of use, along with sections explaining the registration, download, and setup process. Additionally, the website provides information about company values, flexible subscription pricing plans, customer testimonials, and contact options. Overall, Treact uses a clean, organized, and visually appealing design to deliver a user-friendly experience while demonstrating modern frontend web development concepts, including responsive layouts, reusable components, navigation, pricing cards, and user interface design.
+                  </p>
+                  <a href="#" class="project__description--link">
+                    <i class="fa-brands fa-github"></i>
+                  <a href="https://akoroma94.github.io/module-2-final-project/" class="project__description--link">
+                    <i class="fas fa-link"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <div class="row footer__row">
+
+      <figure>
+        <img class="footer__logo--img" src="./assets/Ak Footer Logo.png" alt="">
+      </figure>
+      <div class="footer__social--links">
+        <a href="https://github.com/akoroma94" target="_blank" class="
+        footer__social--link
+       link__hover-effect
+       link__hover-effect--white
+        ">
+          Github
+        </a>
+        <a href="https://www.linkedin.com/in/akmed-koroma-803378a1" target="_blank" class="
+        footer__social--link
+       link__hover-effect
+       link__hover-effect--white
+        ">
+          LinkedIn
+        </a>
+        <a href="#" target="_blank" class="
+        footer__social--link
+       link__hover-effect
+       link__hover-effect--white
+        ">
+          Contact
+        </a>
+        <a href="/assets/Linked In Resume.pdf" target="_blank" class="
+        footer__social--link
+       link__hover-effect
+       link__hover-effect--white
+        ">
+          Resume
+        </a>
+      </div>
+      <div class="footer__copyright">Copyright © 2026 Akmed Koroma</div>
+    </div>
+   </div>
+  </footer>
+</body>
+</html>
