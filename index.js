@@ -3,7 +3,7 @@
 // Public Key User ID: 7fv-YwHc73G-3X5p0
 
 const isModalOpen = false;
-const contrastToggle = false;
+let contrastToggle = false;
 const scaleFactor = 1 / 20;
 
 function moveBackground(event) {
@@ -21,7 +21,7 @@ function moveBackground(event) {
 function toggleContrast() {
   contrastToggle = !contrastToggle;
   if (contrastToggle) {
-  document.body.classList += "dark-theme"
+  document.body.classList += " dark-theme"
   }
   else {
   document.body.classList.remove("dark-theme")

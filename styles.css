@@ -160,7 +160,8 @@ nav,
 }
 
 .dark-theme #personal-logo {
-  filter: none;
+  filter: invert(1);
+  mix-blend-mode: lighten;
 }
 
 .dark-theme .scroll__icon {
